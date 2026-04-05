@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-My name is Johan Berg. I am a 31 year old developer using this page for most of my personal projects.
+My name is Johan Berg. I am a 32 year old developer using this page for most of my personal projects.
 
 This README.md is relatively new, so I will try updating it soon. However, if you are curious about me already (and understand Swedish) I highly recommend you to visit my digital portfolio through [johancberg.se](https://johancberg.se).
 
